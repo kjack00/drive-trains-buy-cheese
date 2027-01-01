@@ -1,14 +1,14 @@
-package com.rowan.tempmodname.datagen;
+package com.rowan.drivetrainsbuycheese.datagen;
 
 
-import com.rowan.tempmodname.TempModName;
+import com.rowan.drivetrainsbuycheese.DriveTrainsBuyCheese;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public class ModItemModelProvider extends ItemModelProvider {
     public ModItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
-        super(output, TempModName.MOD_ID, existingFileHelper);
+        super(output, DriveTrainsBuyCheese.MODID, existingFileHelper);
     }
 
     @Override

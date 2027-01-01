@@ -1,13 +1,12 @@
-package com.rowan.tempmodname.item;
+package com.rowan.drivetrainsbuycheese.item;
 
-
-import com.rowan.tempmodname.TempModName;
+import com.rowan.drivetrainsbuycheese.DriveTrainsBuyCheese;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS =
-            DeferredRegister.createItems(TempModName.MOD_ID);
+            DeferredRegister.createItems(DriveTrainsBuyCheese.MODID);
 
 public static void register(IEventBus eventBus){
     ITEMS.register(eventBus);

@@ -1,6 +1,6 @@
-package com.rowan.tempmodname.datagen;
+package com.rowan.drivetrainsbuycheese.datagen;
 
-import com.rowan.tempmodname.TempModName;
+import com.rowan.drivetrainsbuycheese.DriveTrainsBuyCheese;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -12,7 +12,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class ModItemTagProvider extends ItemTagsProvider {
     public ModItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
-        super(output, lookupProvider, blockTags, TempModName.MOD_ID, existingFileHelper);
+        super(output, lookupProvider, blockTags, DriveTrainsBuyCheese.MODID, existingFileHelper);
     }
 
     @Override

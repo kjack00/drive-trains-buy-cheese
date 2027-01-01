@@ -1,4 +1,4 @@
-package com.rowan.tempmodname.datagen;
+package com.rowan.drivetrainsbuycheese.datagen;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
