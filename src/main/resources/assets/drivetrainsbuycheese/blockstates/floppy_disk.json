@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "thelongtrawl:block/floppy_disk"
+    },
+    "facing=north": {
+      "model": "thelongtrawl:block/floppy_disk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thelongtrawl:block/floppy_disk",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "thelongtrawl:block/floppy_disk",
+      "y": 270
+    }
+  }
+}

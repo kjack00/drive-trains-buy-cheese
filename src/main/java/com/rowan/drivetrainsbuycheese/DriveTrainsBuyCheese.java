@@ -1,5 +1,7 @@
 package com.rowan.drivetrainsbuycheese;
 
+import com.rowan.drivetrainsbuycheese.block.ModBlocks;
+import com.rowan.drivetrainsbuycheese.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -44,8 +46,8 @@ public class DriveTrainsBuyCheese {
     public DriveTrainsBuyCheese(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
 
-        BLOCKS.register(modEventBus);
-        ITEMS.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModItems.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
 
 
@@ -64,7 +66,7 @@ public class DriveTrainsBuyCheese {
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-
+           // event.accept(ModBlocks.TRIANGLE_BLOCK);
         }
     }
 

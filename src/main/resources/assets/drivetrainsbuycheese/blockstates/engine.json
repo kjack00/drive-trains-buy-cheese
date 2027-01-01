@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "thelongtrawl:block/engine"
+    },
+    "facing=north": {
+      "model": "thelongtrawl:block/engine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thelongtrawl:block/engine",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "thelongtrawl:block/engine",
+      "y": 270
+    }
+  }
+}
